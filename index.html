@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kriday Turns One · 1st January 2027 · Shimla</title>
+  <meta
+    name="description"
+    content="Kriday's 1st Birthday Invitation — Friday, 1st January 2027 in Shimla, with the blessings of Lord Ganesha, grandparents Sanjeev Goyal & Anita, and parents Ankit Goyal & Anchal."
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Delicate drifting golden stars & snow-dust canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Royal Velvet Curtains (direct child of body so z-index sits cleanly above all sections) -->
+  <div class="curtain-overlay" id="curtain-overlay" data-state="closed">
+    <div class="curtain-panel curtain-left" aria-hidden="true">
+      <div class="curtain-folds"></div>
+      <div class="curtain-gold-trim"></div>
+    </div>
+    <div class="curtain-panel curtain-right" aria-hidden="true">
+      <div class="curtain-folds"></div>
+      <div class="curtain-gold-trim"></div>
+    </div>
+
+    <div class="curtain-seal-wrap">
+      <button
+        type="button"
+        class="curtain-seal"
+        id="open-curtain-btn"
+        aria-label="Open curtains to reveal Lord Ganesha and Kriday's 1st Birthday invitation"
+      >
+        <span class="seal-ring"></span>
+        <span class="seal-inner">
+          <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
+            <circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2.5" />
+            <path d="M20 9v22M14 14c3-2 9-2 12 0M15 26c3 2 7 2 10 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <circle cx="20" cy="20" r="2.2" fill="currentColor" />
+          </svg>
+          <span class="seal-label">Unveil Invite</span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Floating compact top bar -->
+  <header class="site-header" id="site-header">
+    <a href="#sanctuary" class="brand-mark" aria-label="Kriday 1st Birthday">
+      <svg class="brand-crown" viewBox="0 0 32 24" width="20" height="15" aria-hidden="true">
+        <path d="M3 19L5.5 7.5L11.5 13L16 4L20.5 13L26.5 7.5L29 19H3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        <circle cx="16" cy="3" r="1.4" fill="currentColor" />
+      </svg>
+      <span>Kriday · 01.01.2027</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Quick Navigation">
+      <a href="#journey">12 Months</a>
+      <a href="#celebration">Shimla</a>
+      <button type="button" class="nav-pill subtle" id="replay-curtains-btn">Replay Curtains</button>
+    </nav>
+  </header>
+
+  <!-- =========================================================
+       ACT I: ROYAL CURTAIN REVEAL + GANESHA + COMPACT HERO
+       ========================================================= -->
+  <section class="curtain-stage" id="sanctuary" aria-label="Sacred Reveal">
+    <!-- Revealed Sanctuary -->
+    <div class="sanctuary-content" id="sanctuary-content">
+      <!-- Boys Birthday Floating Vector Props -->
+      <div class="hero-props" aria-hidden="true">
+        <svg class="prop prop-balloon-left" viewBox="0 0 64 96" width="54" height="80">
+          <path d="M32 6C19 6 10 16.5 10 30c0 14 11 26 22 29 11-3 22-15 22-29C54 16.5 45 6 32 6Z" fill="rgba(126,196,242,0.22)" stroke="#7EC4F2" stroke-width="1.6" />
+          <path d="M22 18c-3 4-4 9-3 14" fill="none" stroke="#EAF6FF" stroke-width="1.8" stroke-linecap="round" opacity="0.7" />
+          <path d="M30 59l2 4 2-4" fill="#7EC4F2" />
+          <path d="M32 63c-3 7 4 14-1 25" fill="none" stroke="#E5C271" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2 2" />
+        </svg>
+
+        <svg class="prop prop-plane-right" viewBox="0 0 72 54" width="60" height="45">
+          <path d="M6 26L64 8L46 46L30 33L6 26Z" fill="rgba(126,196,242,0.16)" stroke="#7EC4F2" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M64 8L30 33L28 45L36 37" fill="none" stroke="#E5C271" stroke-width="1.3" stroke-linejoin="round" />
+        </svg>
+
+        <svg class="prop prop-cake-left" viewBox="0 0 48 48" width="40" height="40">
+          <rect x="10" y="25" width="28" height="12" rx="3" fill="rgba(126,196,242,0.18)" stroke="#7EC4F2" stroke-width="1.4" />
+          <path d="M10 30c3 2.5 5 2.5 8 0s5-2.5 8 0 6 2.5 12 0" fill="none" stroke="#7EC4F2" stroke-width="1.2" />
+          <rect x="22" y="15" width="4" height="10" rx="1" fill="rgba(229,194,113,0.3)" stroke="#E5C271" stroke-width="1.2" />
+          <path d="M24 8c1.9 2.2 1.9 4.4 0 5.8-1.9-1.4-1.9-3.6 0-5.8Z" fill="#E5C271" />
+        </svg>
+
+        <svg class="prop prop-horse-right" viewBox="0 0 64 48" width="52" height="39">
+          <path d="M8 38c14 8 34 8 48 0" fill="none" stroke="#E5C271" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M20 40l3-12M44 40l-3-12" stroke="#7EC4F2" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M18 26c0-4 5-7 14-7h9l5-8c1-2 4-1 5 1l2 6-4 3-2 8H22c-3 0-4-1-4-3Z" fill="rgba(126,196,242,0.16)" stroke="#7EC4F2" stroke-width="1.4" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <!-- Sacred Lord Ganesha + Pure Hindi Shloka -->
+      <div class="ganesha-cluster">
+        <div class="ganesha-frame">
+          <svg class="mandala-halo" viewBox="0 0 320 320" aria-hidden="true">
+            <circle cx="160" cy="160" r="148" fill="none" stroke="#E5C271" stroke-width="0.8" stroke-dasharray="3 6" opacity="0.65" />
+            <circle cx="160" cy="160" r="134" fill="none" stroke="#E5C271" stroke-width="0.6" opacity="0.45" />
+            <g stroke="#E5C271" stroke-width="0.8" fill="none" opacity="0.6">
+              <path d="M160 6l6 16-6 6-6-6 6-16Z" />
+              <path d="M160 314l6-16-6-6-6 6 6 16Z" />
+              <path d="M6 160l16-6 6 6-6 6-16-6Z" />
+              <path d="M314 160l-16-6-6 6 6 6 16-6Z" />
+            </g>
+          </svg>
+          <div class="ganesha-arch">
+            <img
+              src="assets/ganesha-hero.jpg"
+              alt="Lord Ganesha gold-foil illustration"
+              class="ganesha-img"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+
+        <blockquote class="ganesha-shloka" lang="hi" aria-label="श्री गणेश वंदना">
+          <p class="shloka-line">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।</p>
+          <p class="shloka-line">निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
+        </blockquote>
+      </div>
+
+      <!-- Royal Filigree Invitation Card (Mobile-First, Luminous & Zero Repetition) -->
+      <article class="hero-invite-card" aria-label="Birthday Invitation Card">
+        <!-- Corner Gold Filigree Ornaments -->
+        <svg class="filigree tl" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+          <path d="M2 34V10C2 5.6 5.6 2 10 2h24" fill="none" stroke="currentColor" stroke-width="1.3" />
+          <path d="M7 22V12c0-2.8 2.2-5 5-5h10" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+          <circle cx="10" cy="10" r="1.8" fill="currentColor" />
+        </svg>
+        <svg class="filigree tr" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+          <path d="M2 34V10C2 5.6 5.6 2 10 2h24" fill="none" stroke="currentColor" stroke-width="1.3" />
+          <path d="M7 22V12c0-2.8 2.2-5 5-5h10" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+          <circle cx="10" cy="10" r="1.8" fill="currentColor" />
+        </svg>
+        <svg class="filigree bl" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+          <path d="M2 34V10C2 5.6 5.6 2 10 2h24" fill="none" stroke="currentColor" stroke-width="1.3" />
+          <path d="M7 22V12c0-2.8 2.2-5 5-5h10" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+          <circle cx="10" cy="10" r="1.8" fill="currentColor" />
+        </svg>
+        <svg class="filigree br" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+          <path d="M2 34V10C2 5.6 5.6 2 10 2h24" fill="none" stroke="currentColor" stroke-width="1.3" />
+          <path d="M7 22V12c0-2.8 2.2-5 5-5h10" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+          <circle cx="10" cy="10" r="1.8" fill="currentColor" />
+        </svg>
+
+        <span class="turns-one-badge">1st Birthday Invitation</span>
+
+        <div class="hero-portrait-duo">
+          <button
+            type="button"
+            class="parents-arch-btn"
+            data-lightbox-src="assets/parents-kriday.jpg"
+            data-lightbox-alt="Ankit Goyal and Anchal with baby Kriday"
+            aria-label="View photo of parents Ankit Goyal and Anchal with Kriday"
+          >
+            <img src="assets/parents-kriday.jpg" alt="Ankit Goyal and Anchal holding baby Kriday" />
+          </button>
+
+          <div class="hero-kid-orb">
+            <svg class="orb-crown" viewBox="0 0 44 30" width="36" height="25" aria-hidden="true">
+              <path d="M4 24L8 9l8.5 7.5L22 5l5.5 11.5L36 9l4 15H4Z" fill="#E5C271" stroke="#FAF6EE" stroke-width="1.2" stroke-linejoin="round" />
+              <circle cx="22" cy="3.5" r="1.7" fill="#E5C271" />
+            </svg>
+            <button
+              type="button"
+              class="orb-frame"
+              data-lightbox-src="assets/kriday-cutout.png"
+              data-lightbox-alt="Baby Kriday"
+              aria-label="View portrait of Kriday"
+            >
+              <img src="assets/kriday-cutout.png" alt="Baby Kriday" class="orb-kid-img" />
+            </button>
+          </div>
+        </div>
+
+        <div class="invite-family-hierarchy">
+          <div class="family-block">
+            <span class="family-role">With the Blessings of Grandparents</span>
+            <p class="family-name-lg">Sanjeev Goyal &amp; Anita</p>
+          </div>
+
+          <div class="family-block">
+            <span class="family-role sky">Beloved Parents</span>
+            <p class="family-name-lg">Ankit Goyal &amp; Anchal</p>
+          </div>
+        </div>
+
+        <p class="invite-lead-line">Cordially invite you to celebrate the first birthday of</p>
+
+        <h1 class="hero-name">Kriday</h1>
+
+        <div class="invite-date-pill">
+          <span>Friday, 1st January 2027</span>
+          <span class="pill-sep" aria-hidden="true">✦</span>
+          <span>Shimla</span>
+        </div>
+
+        <div class="hero-cta-row">
+          <a href="#journey" class="glow-btn">Explore 12 Months</a>
+          <a href="#celebration" class="ghost-btn">Shimla &amp; Details</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <main>
+    <!-- =========================================================
+         ACT II: INNOVATIVE 12-MONTH 3D ORBITAL GALLERY (NO PHOTO LABELS)
+         ========================================================= -->
+    <section
+      class="section journey-section"
+      id="journey"
+      aria-roledescription="carousel"
+      aria-label="Kriday's 12-Month Photo Journey"
+    >
+      <div class="container journey-head">
+        <div>
+          <p class="eyebrow">Twelve Little Chapters</p>
+          <h2 class="section-title">Month 1 to Month 12</h2>
+        </div>
+
+        <div class="journey-controls-bar">
+          <span class="active-month-readout" id="active-month-readout" aria-hidden="true">Month 01 / 12</span>
+          <button type="button" class="pill-btn" id="autoplay-toggle" aria-label="Pause automatic photo reel">
+            <svg class="icon-pause" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+              <rect x="3" y="2.5" width="3.5" height="11" rx="1" fill="currentColor" />
+              <rect x="9.5" y="2.5" width="3.5" height="11" rx="1" fill="currentColor" />
+            </svg>
+            <svg class="icon-play" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" hidden>
+              <path d="M4 2.5L13 8L4 13.5V2.5Z" fill="currentColor" />
+            </svg>
+            <span id="autoplay-label">Pause</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 3D Perspective Auto-Gliding Track -->
+      <div class="carousel">
+        <div class="carousel-controls">
+          <button type="button" class="nav-arrow prev" data-direction="previous" aria-label="Previous month photo">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button type="button" class="nav-arrow next" data-direction="next" aria-label="Next month photo">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="carousel-track" id="carousel-track" tabindex="0" role="group" aria-label="12 Monthly Photos of Kriday">
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="1 of 12" data-marker-name="Month 1">
+            <button type="button" class="photo-card-btn" data-open-lightbox="0" aria-label="View Month 1 photo">
+              <span class="month-chip">01</span>
+              <img src="assets/months/m01.jpg" alt="Kriday Month 1" loading="eager" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="2 of 12" data-marker-name="Month 2">
+            <button type="button" class="photo-card-btn" data-open-lightbox="1" aria-label="View Month 2 photo">
+              <span class="month-chip">02</span>
+              <img src="assets/months/m02.jpg" alt="Kriday Month 2" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="3 of 12" data-marker-name="Month 3">
+            <button type="button" class="photo-card-btn" data-open-lightbox="2" aria-label="View Month 3 photo">
+              <span class="month-chip">03</span>
+              <img src="assets/months/m03.jpg" alt="Kriday Month 3" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="4 of 12" data-marker-name="Month 4">
+            <button type="button" class="photo-card-btn" data-open-lightbox="3" aria-label="View Month 4 photo">
+              <span class="month-chip">04</span>
+              <img src="assets/months/m04.jpg" alt="Kriday Month 4" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="5 of 12" data-marker-name="Month 5">
+            <button type="button" class="photo-card-btn" data-open-lightbox="4" aria-label="View Month 5 photo">
+              <span class="month-chip">05</span>
+              <img src="assets/months/m05.jpg" alt="Kriday Month 5" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="6 of 12" data-marker-name="Month 6">
+            <button type="button" class="photo-card-btn" data-open-lightbox="5" aria-label="View Month 6 photo">
+              <span class="month-chip">06</span>
+              <img src="assets/months/m06.jpg" alt="Kriday Month 6" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="7 of 12" data-marker-name="Month 7">
+            <button type="button" class="photo-card-btn" data-open-lightbox="6" aria-label="View Month 7 photo">
+              <span class="month-chip">07</span>
+              <img src="assets/months/m07.jpg" alt="Kriday Month 7" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="8 of 12" data-marker-name="Month 8">
+            <button type="button" class="photo-card-btn" data-open-lightbox="7" aria-label="View Month 8 photo">
+              <span class="month-chip">08</span>
+              <img src="assets/months/m08.jpg" alt="Kriday Month 8" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="9 of 12" data-marker-name="Month 9">
+            <button type="button" class="photo-card-btn" data-open-lightbox="8" aria-label="View Month 9 photo">
+              <span class="month-chip">09</span>
+              <img src="assets/months/m09.jpg" alt="Kriday Month 9" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="10 of 12" data-marker-name="Month 10">
+            <button type="button" class="photo-card-btn" data-open-lightbox="9" aria-label="View Month 10 photo">
+              <span class="month-chip">10</span>
+              <img src="assets/months/m10.jpg" alt="Kriday Month 10" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="11 of 12" data-marker-name="Month 11">
+            <button type="button" class="photo-card-btn" data-open-lightbox="10" aria-label="View Month 11 photo">
+              <span class="month-chip">11</span>
+              <img src="assets/months/m11.jpg" alt="Kriday Month 11" loading="lazy" />
+            </button>
+          </div>
+          <div class="month-slide" role="group" aria-roledescription="slide" aria-label="12 of 12" data-marker-name="Month 12">
+            <button type="button" class="photo-card-btn" data-open-lightbox="11" aria-label="View Month 12 photo">
+              <span class="month-chip">12</span>
+              <img src="assets/months/m12.jpg" alt="Kriday Month 12" loading="lazy" />
+            </button>
+          </div>
+        </div>
+
+        <p class="visually-hidden" id="carousel-status" role="status" aria-live="polite"></p>
+
+        <!-- Glowing 1-to-12 Month Scrubber Dial -->
+        <div class="dial-footer">
+          <div class="glide-progress" aria-hidden="true">
+            <span class="glide-progress-bar" id="glide-progress-bar"></span>
+          </div>
+          <nav class="carousel-markers month-dial" id="carousel-markers" aria-label="Select Month 1 to 12"></nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACT III: COMPACT SHIMLA & COUNTDOWN BENTO (NO REPETITION)
+         ========================================================= -->
+    <section class="section celebration-section" id="celebration">
+      <div class="container bento-grid">
+        <!-- Scenic Shimla Dual Cards -->
+        <div class="shimla-bento parallax-wrapper" aria-label="Scenic views of Shimla">
+          <figure class="shimla-card primary parallax-layer" data-parallax-speed="20">
+            <img src="assets/shimla-ridge.jpg" alt="Christ Church on The Ridge in Shimla in winter" loading="lazy" />
+          </figure>
+          <figure class="shimla-card secondary parallax-layer" data-parallax-speed="-18">
+            <img src="assets/shimla-hills.jpg" alt="Misty Himalayan pine valley in Shimla" loading="lazy" />
+          </figure>
+        </div>
+
+        <!-- Celebration Countdown & Actions Card -->
+        <div class="details-bento">
+          <!-- Minimalist Bunting Accent -->
+          <svg class="bento-bunting" viewBox="0 0 280 28" width="240" height="24" aria-hidden="true">
+            <path d="M6 4 Q140 16 274 4" fill="none" stroke="#E5C271" stroke-width="1.1" />
+            <polygon points="32,7 46,21 60,9" fill="rgba(126,196,242,0.35)" stroke="#7EC4F2" stroke-width="0.9" />
+            <polygon points="84,10 98,24 112,11" fill="rgba(229,194,113,0.35)" stroke="#E5C271" stroke-width="0.9" />
+            <polygon points="136,11 150,25 164,11" fill="rgba(126,196,242,0.35)" stroke="#7EC4F2" stroke-width="0.9" />
+            <polygon points="188,10 202,24 216,9" fill="rgba(229,194,113,0.35)" stroke="#E5C271" stroke-width="0.9" />
+            <polygon points="236,7 248,20 260,6" fill="rgba(126,196,242,0.35)" stroke="#7EC4F2" stroke-width="0.9" />
+          </svg>
+
+          <p class="eyebrow">Join the Celebration</p>
+          <h2 class="section-title">New Year's Day in Shimla</h2>
+          <p class="bento-copy">
+            Amidst snow-kissed Himalayan pines &amp; warm winter cheer — <strong>6:30 PM Onwards</strong>.
+          </p>
+
+          <div class="countdown" id="countdown" aria-label="Countdown to 1st January 2027">
+            <div class="count-box">
+              <span class="count-num" id="cd-days">--</span>
+              <span class="count-unit">Days</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="cd-hours">--</span>
+              <span class="count-unit">Hours</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="cd-mins">--</span>
+              <span class="count-unit">Mins</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="cd-secs">--</span>
+              <span class="count-unit">Secs</span>
+            </div>
+          </div>
+
+          <div class="bento-actions">
+            <button type="button" class="glow-btn" id="download-ics-btn">Save Date (.ics)</button>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>With warmest love · <strong>Sanjeev Goyal &amp; Anita</strong> · <strong>Ankit Goyal &amp; Anchal</strong></p>
+  </footer>
+
+  <!-- =========================================================
+       DIALOG 1: CLEAN PHOTO LIGHTBOX
+       ========================================================= -->
+  <dialog class="modal-dialog lightbox-dialog" id="lightbox-dialog" aria-label="Photo Preview">
+    <div class="dialog-shell">
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Close photo preview">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </dialog>
+
+  
+  <script type="module" src="script.js"></script>
+</body>
+</html>
